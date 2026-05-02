@@ -43,7 +43,7 @@
 本项目使用 **PlatformIO** 进行开发，请确保你的 IDE (VSCode) 已安装 PlatformIO 插件。
 
 ### 1. 克隆仓库
-    git clone https://github.com/YourUsername/HIT-SmartDorm-Lock.git
+    git clone https://github.com/RS-HIT/HIT-SmartDorm-Lock.git
     cd HIT-SmartDorm-Lock
 
 ### 2. 配置敏感信息
